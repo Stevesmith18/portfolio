@@ -123,7 +123,7 @@ export const projects = [
   {
     title: 'Cricket Analytics Dashboard',
     description:
-      'Explores IPL 2017 performances with player rankings, charts and side-by-side comparisons.',
+      'Records cricket performances and compares players, with rankings and charts.',
     tools: ['Next.js', 'TypeScript', 'MongoDB', 'Recharts'],
     icon: Trophy,
     gradient: 'from-amber-500 to-orange-600',
