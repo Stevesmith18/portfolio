@@ -29,8 +29,8 @@ The contact form opens the visitor's email app with the message filled in. It do
 
 ## Put it online
 
-```
-npm run build
-```
+The live site is at https://stevesmith18.github.io/portfolio/
 
-This creates a `dist` folder that you can upload to a static host such as Netlify, Vercel or Cloudflare Pages.
+Every push to the `main` branch rebuilds and publishes it through GitHub Pages. The setup is in `.github/workflows/deploy.yml`.
+
+To host it somewhere else, run `npm run build` and upload the `dist` folder it creates.

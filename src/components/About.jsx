@@ -24,7 +24,7 @@ export default function About() {
             <div className="size-full rounded-full border-2 border-blue-500/60 bg-linear-to-r from-blue-950 to-purple-950 p-[6%]">
               {profile.photo ? (
                 <img
-                  src={profile.photo}
+                  src={import.meta.env.BASE_URL + profile.photo.replace(/^\//, '')}
                   alt={`Portrait of ${profile.name}`}
                   className="size-full rounded-full object-cover"
                 />
